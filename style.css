@@ -1,0 +1,10 @@
+body {
+  background-color: linen;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 50px;
+    
+
+}
